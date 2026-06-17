@@ -1,0 +1,134 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cars Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1500') center/cover;
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 10px;
+}
+
+.price{
+    color:red;
+    font-weight:bold;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#111;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cars Store</h1>
+    <p>Accesorios y refacciones para autos</p>
+</header>
+
+<section class="hero">
+    <h1>Todo para tu automóvil</h1>
+</section>
+
+<section class="products">
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1000">
+    <h3>Rines Deportivos</h3>
+    <p class="price">$4,999 MXN</p>
+    <button>Comprar</button>
+</div>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1000">
+    <h3>Faros LED</h3>
+    <p class="price">$1,999 MXN</p>
+    <button>Comprar</button>
+</div>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1000">
+    <h3>Kit de Limpieza</h3>
+    <p class="price">$499 MXN</p>
+    <button>Comprar</button>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 Cars Store</p>
+</footer>
+
+</body>
+</html>
